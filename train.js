@@ -1,3 +1,22 @@
+/*TASK K: 
+
+Shunday function yozing,
+ u string qabul qilsin va string
+  ichidagi unli harflar sonini qaytarsin.
+MASALAN: countVowels("string") return 1;*/
+
+function countVowels(string) {
+    let count = 0;
+    for (let harf of string) {
+        if ("aeiou".includes(harf.toLowerCase())) {
+            count++;
+        }
+    }
+    return count;
+}
+console.log(countVowels("string"));
+
+
 /*TASK F:
 
 Yagona string argumentga ega findDoublers nomli function tuzing
@@ -7,7 +26,7 @@ true yokida false natija qaytarsin.
 MASALAN: findDoublers("hello"); natija true qaytadi.
  Sababi ikki marotaba takrorlangan 'll' harfi mavjud!*/
 
- function findDoublers(word) {
+ /*function findDoublers(word) {
     for (let e of word) {
         if (word.split(e).length - 1 > 1) {
             return true;
@@ -15,7 +34,7 @@ MASALAN: findDoublers("hello"); natija true qaytadi.
     }
     return false;
 }
-console.log(findDoublers("hello"));
+console.log(findDoublers("hello"));*/
 
 
 /*TASK E: 
